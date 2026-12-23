@@ -140,11 +140,16 @@ Zotero ships a cross-application picker — the same floating search box that Wo
 
 Write `::: {#refs}` / `:::` (Pandoc syntax) in a note; in reading mode it renders as a CSL-formatted bibliography of the note's cited keys.
 
+### Comment bubbles
+
+The comment button in a note's header bar (or the **Show/hide comments** command, or the editor's right-click menu) collapses `<!-- … -->` and `%% … %%` comments into small bubbles. Hover a bubble to read the comment. Click it, or move the cursor into the comment, to edit it. Only the display changes; the file is left as it is.
+
 ### Commands
 
 All available in the command palette:
 
 - Open references panel
+- Show/hide comments
 - Insert citation
 - Insert citation from Zotero (picker dialog)
 - Insert references block

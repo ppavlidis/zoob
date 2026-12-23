@@ -2,7 +2,7 @@
 // Copy the three plugin files into a vault's .obsidian/plugins/zoob directory.
 // Usage:
 //   ZOOB_VAULT_PLUGIN_DIR=/path/to/vault/.obsidian/plugins/zoob node scripts/deploy.mjs
-// or set ZOOB_VAULT_PLUGIN_DIR in a local .env-like file (see package.json scripts).
+// (The esbuild config also does this after each build; see README "Build & install".)
 
 import { copyFileSync, existsSync, mkdirSync, statSync, unlinkSync, lstatSync } from "node:fs";
 import { resolve } from "node:path";
@@ -14,7 +14,7 @@ if (!dest) {
     "ZOOB_VAULT_PLUGIN_DIR is not set.\n" +
       "Example:\n" +
       "  export ZOOB_VAULT_PLUGIN_DIR=\"/path/to/vault/.obsidian/plugins/zoob\"\n" +
-      "  npm run deploy",
+      "  node scripts/deploy.mjs",
   );
   process.exit(1);
 }
